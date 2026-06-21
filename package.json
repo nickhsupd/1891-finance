@@ -1,0 +1,22 @@
+{
+  "name": "phi-psi-endowment",
+  "version": "1.0.0",
+  "description": "Phi Kappa Psi (California Beta, Stanford) endowment deck",
+  "main": "index.js",
+  "scripts": {
+    "dev": "slidev",
+    "slides:build": "slidev build",
+    "slides:export": "slidev export"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@slidev/cli": "^52.15.0",
+    "@slidev/theme-default": "^0.25.0"
+  },
+  "devDependencies": {
+    "vercel": "^53.0.1"
+  }
+}
