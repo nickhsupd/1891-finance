@@ -26,7 +26,7 @@ head:
 <!-- Slide 1: Title -->
 <div style="position:absolute;inset:0;display:flex;">
   <div style="flex:0 0 44%;background:var(--cardinal);display:flex;flex-direction:column;justify-content:center;padding:0 3rem;">
-    <h1 class="reveal" style="font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:700;line-height:1.1;margin:0;color:#fff;">Stanford Phi Psi Endowment</h1>
+    <h1 class="reveal" style="font-family:'Playfair Display',serif;font-size:3.3rem;font-weight:700;line-height:1.12;margin:0;color:#fff;">Stanford<br/>Phi Psi<br/>Endowment</h1>
     <div class="reveal reveal-delay-1" style="width:70px;height:4px;background:#C7A14A;border-radius:2px;margin-top:1.5rem;"></div>
   </div>
   <div style="flex:1;background-image:url(/chapter-group.jpg);background-size:cover;background-position:center 38%;"></div>
@@ -40,24 +40,38 @@ layout: default
 <div style="padding:2.2rem 3.5rem;height:100%;display:flex;flex-direction:column;">
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">Who We Are</h2>
   <div class="gold-rule reveal reveal-delay-1" style="margin-top:0.7rem;"></div>
-  <div style="display:grid;grid-template-columns:0.75fr 1.45fr 1fr;gap:2.2rem;flex:1;align-items:center;">
-    <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;gap:1.05rem;">
-      <div><div class="stat" style="font-size:2.5rem;color:var(--cardinal);">65</div><div class="stat-label">Active Members</div></div>
-      <div><div class="stat" style="font-size:2.5rem;color:var(--gold);">3.91</div><div class="stat-label">Chapter GPA</div></div>
-      <div><div class="stat" style="font-size:2.5rem;color:var(--cardinal);">12%</div><div class="stat-label">First-Gen, Low Income</div></div>
-      <div><div class="stat" style="font-size:2.5rem;color:var(--gold);">50%</div><div class="stat-label">On Financial Aid</div></div>
+  <!-- Hero stat band -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);margin:1.5rem 0 1.6rem;">
+    <div class="reveal reveal-delay-1" style="text-align:center;padding:0 0.5rem;">
+      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">65</div>
+      <div class="stat-label" style="margin-top:0.5rem;">Active Members</div>
     </div>
+    <div class="reveal reveal-delay-2" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
+      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--gold);line-height:1;">3.91</div>
+      <div class="stat-label" style="margin-top:0.5rem;">Chapter GPA</div>
+    </div>
+    <div class="reveal reveal-delay-3" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
+      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">12%</div>
+      <div class="stat-label" style="margin-top:0.5rem;">First-Gen, Low Income</div>
+    </div>
+    <div class="reveal reveal-delay-4" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
+      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--gold);line-height:1;">50%</div>
+      <div class="stat-label" style="margin-top:0.5rem;">On Financial Aid</div>
+    </div>
+  </div>
+  <!-- People + photo -->
+  <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:2.2rem;flex:1;align-items:center;">
     <div class="reveal reveal-delay-2">
       <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:0.5rem;">Our People</div>
       <div style="font-size:0.9rem;color:var(--ink);line-height:1.4;">
-        <div style="padding:0.46rem 0;border-bottom:1px solid var(--hair);"><strong>Editor in Chief</strong> of The Stanford Daily</div>
-        <div style="padding:0.46rem 0;border-bottom:1px solid var(--hair);"><strong>Director</strong> of TreeHacks: Stanford&#x2019;s flagship hackathon</div>
-        <div style="padding:0.46rem 0;border-bottom:1px solid var(--hair);"><strong>Student Body Class President</strong> of Stanford University</div>
-        <div style="padding:0.46rem 0;border-bottom:1px solid var(--hair);"><strong>First Freshman TA</strong> of Stanford Economics Department</div>
-        <div style="padding:0.46rem 0;color:var(--ink-soft);">And more people doing amazing things from launching satellites to building their own startups</div>
+        <div style="padding:0.42rem 0;border-bottom:1px solid var(--hair);"><strong>Editor in Chief</strong> of The Stanford Daily</div>
+        <div style="padding:0.42rem 0;border-bottom:1px solid var(--hair);"><strong>Director</strong> of TreeHacks: Stanford&#x2019;s flagship hackathon</div>
+        <div style="padding:0.42rem 0;border-bottom:1px solid var(--hair);"><strong>Student Body Class President</strong> of Stanford University</div>
+        <div style="padding:0.42rem 0;border-bottom:1px solid var(--hair);"><strong>First Freshman TA</strong> of Stanford Economics Department</div>
+        <div style="padding:0.42rem 0;color:var(--ink-soft);">And more people doing amazing things from launching satellites to building their own startups</div>
       </div>
     </div>
-    <div class="reveal reveal-delay-3 photo-frame" style="height:340px;border-bottom:5px solid var(--cardinal);background-image:url(/social-night.png);background-size:cover;background-position:center 30%;"></div>
+    <div class="reveal reveal-delay-3 photo-frame" style="height:280px;border-bottom:5px solid var(--cardinal);background-image:url(/social-night.png);background-size:cover;background-position:center 30%;"></div>
   </div>
   <div class="page-num">2</div>
 </div>
@@ -71,18 +85,22 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">Life at Phi Psi</h2>
   <p class="subhead reveal reveal-delay-1">We don&#x2019;t just live together: we go places, build things, and form deep bonds.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1rem;flex:1;margin-top:1rem;">
-    <div class="reveal reveal-delay-1 photo-frame" style="position:relative;background-image:url(/football.png);background-size:cover;background-position:center 25%;">
-      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.92rem;padding:0.45rem 1rem;">Football Games</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;flex:1;margin-top:1.1rem;">
+    <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;">
+      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/football.png);background-size:cover;background-position:center 25%;"></div>
+      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Football Games</div>
     </div>
-    <div class="reveal reveal-delay-2 photo-frame" style="position:relative;background-image:url(/costume-night.png);background-size:cover;background-position:center 22%;">
-      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.92rem;padding:0.45rem 1rem;">Bay to Breakers (Costume Marathon)</div>
+    <div class="reveal reveal-delay-2" style="display:flex;flex-direction:column;">
+      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/costume-night.png);background-size:cover;background-position:center 22%;"></div>
+      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Bay to Breakers (Costume Marathon)</div>
     </div>
-    <div class="reveal reveal-delay-3 photo-frame" style="position:relative;background-image:url(/ski-trip.jpg);background-size:cover;background-position:center;">
-      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.92rem;padding:0.45rem 1rem;">Ski Trips</div>
+    <div class="reveal reveal-delay-3" style="display:flex;flex-direction:column;">
+      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/ski-trip.jpg);background-size:cover;background-position:center;"></div>
+      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Ski Trips</div>
     </div>
-    <div class="reveal reveal-delay-4 photo-frame" style="position:relative;background-image:url(/build-truck.png);background-size:cover;background-position:center;">
-      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.92rem;padding:0.45rem 1rem;">Builds (Building self-driving mini truck)</div>
+    <div class="reveal reveal-delay-4" style="display:flex;flex-direction:column;">
+      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/build-truck.png);background-size:cover;background-position:center;"></div>
+      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Builds (Building self-driving mini truck)</div>
     </div>
   </div>
   <div class="page-num">3</div>
