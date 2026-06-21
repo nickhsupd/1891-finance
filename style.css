@@ -12,7 +12,8 @@
   --sandstone: #F4F0E6;      /* warm light panel */
   --sand-line: #E0D9C7;      /* hairline on sandstone */
   --paper: #ffffff;
-  --gold: #B1040E;           /* bright cardinal for highlights */
+  --gold: #C8A24A;           /* collegiate gold — numerals & rules */
+  --hair: #E4E0D6;           /* light divider line */
 }
 
 /* Base layout — warm white, Stanford black text */
@@ -45,6 +46,22 @@
   color: var(--ink-soft);
   line-height: 1.55;
   max-width: 46ch;
+}
+/* Gray subtitle that sits under a heading, above the gold rule */
+.subhead {
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  margin: 0.45rem 0 0;
+  max-width: 80ch;
+}
+/* Full-width gold rule under the heading block */
+.gold-rule {
+  height: 3px;
+  background: var(--gold);
+  border: none;
+  border-radius: 2px;
+  margin: 0.9rem 0 0;
 }
 .page-num {
   margin-top: auto;
@@ -87,12 +104,20 @@
 .card-cardinal .stat,
 .card-cardinal .stat-label { color: #fff; }
 
-/* Numbered step card */
+/* Big gold numeral (1 / 2 / 3) */
 .step-num {
   font-family: var(--font-serif);
-  font-size: 2.1rem;
+  font-size: 3.2rem;
   font-weight: 700;
-  color: var(--cardinal);
+  color: var(--gold);
+  line-height: 1;
+}
+/* Small gold numeral (01 / 02 / 03) */
+.step-num-sm {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold);
   line-height: 1;
 }
 
