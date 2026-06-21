@@ -24,12 +24,12 @@ head:
 ---
 
 <!-- Slide 1: Title -->
-<div style="position:absolute;inset:0;background-image:url(/chapter-group.jpg);background-size:cover;background-position:center 38%;"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,45,41,0.25) 0%,rgba(94,11,11,0.30) 45%,rgba(94,11,11,0.88) 100%);"></div>
-<div style="position:absolute;left:0;right:0;bottom:0;padding:0 3.5rem 2.6rem;color:#fff;">
-  <div class="reveal" style="font-size:0.78rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#f3e7d8;margin-bottom:0.7rem;">Phi Kappa Psi &#183; California Beta &#183; Stanford University</div>
-  <h1 class="reveal reveal-delay-1" style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;line-height:1.02;margin:0;color:#fff;">The Phi Psi Endowment</h1>
-  <p class="reveal reveal-delay-2" style="font-size:1.15rem;color:#f0e6d8;margin:0.9rem 0 0;max-width:40ch;">Securing the future of California Beta, one graduating class at a time.</p>
+<div style="position:absolute;inset:0;display:flex;">
+  <div style="flex:0 0 44%;background:var(--cardinal);display:flex;flex-direction:column;justify-content:center;padding:0 3rem;">
+    <h1 class="reveal" style="font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:700;line-height:1.1;margin:0;color:#fff;">Stanford Phi Psi Endowment</h1>
+    <div class="reveal reveal-delay-1" style="width:70px;height:4px;background:#C7A14A;border-radius:2px;margin-top:1.5rem;"></div>
+  </div>
+  <div style="flex:1;background-image:url(/chapter-group.jpg);background-size:cover;background-position:center 38%;"></div>
 </div>
 
 ---
