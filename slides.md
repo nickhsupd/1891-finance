@@ -93,7 +93,7 @@ layout: default
     <div class="reveal reveal-delay-1 photo-frame" style="grid-area:football;position:relative;background-image:url(/football.png);background-size:cover;background-position:center 42%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Football Games</div>
     </div>
-    <div class="reveal reveal-delay-3 photo-frame" style="grid-area:ski;position:relative;background-image:url(/ski-trip.jpg);background-size:cover;background-position:center 50%;">
+    <div class="reveal reveal-delay-3 photo-frame" style="grid-area:ski;position:relative;background-image:url(/ski-trip.jpg);background-size:cover;background-position:center 82%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.88rem;padding:0.45rem 1rem;border-top-right-radius:8px;">Ski Trips</div>
     </div>
     <div class="reveal reveal-delay-4 photo-frame" style="grid-area:build;position:relative;background-image:url(/build-truck.png);background-size:cover;background-position:center 50%;">
