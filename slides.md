@@ -358,7 +358,7 @@ layout: default
 ---
 
 <!-- Slide 12: Stanford Management Company (dark) -->
-<div style="position:absolute;inset:0;background:#3d0a0a;"></div>
+<div style="position:absolute;inset:0;background:var(--cardinal);"></div>
 <div style="position:absolute;inset:0;padding:2.4rem 3.5rem;display:flex;flex-direction:column;color:#fff;">
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:#fff;margin:0;">Stanford Management Company</h2>
   <p class="reveal reveal-delay-1" style="font-size:0.98rem;color:rgba(255,255,255,0.72);line-height:1.5;margin:0.45rem 0 0;">The same institution that manages Stanford University&#x2019;s $36B+ endowment.</p>
