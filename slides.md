@@ -147,20 +147,25 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">We Do More With Less</h2>
   <p class="subhead reveal reveal-delay-1">While peer chapters spend tens of thousands per event, we build our own setups from basic materials we buy at Home Depot.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;flex:1;align-items:center;">
-    <div class="reveal reveal-delay-1" style="padding-right:2.5rem;">
-      <div style="font-weight:700;font-size:1.15rem;color:var(--cardinal);margin-bottom:0.3rem;">Sigma Phi Epsilon</div>
-      <div class="stat" style="font-size:3.6rem;line-height:1;">$15,000</div>
-      <div style="font-size:0.92rem;font-style:italic;color:var(--ink);margin-top:0.5rem;">on a single formal to co-host with Alpha Phi</div>
-      <div style="font-size:0.82rem;color:var(--ink-soft);margin-top:0.5rem;">Plus $10,000 on a metal structure, same semester.</div>
+  <div style="display:grid;grid-template-columns:1.45fr 1fr;gap:1.8rem;flex:1;align-items:stretch;">
+    <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;justify-content:center;">
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:0.9rem;">What peers spend on a single event</div>
+      <div style="display:flex;align-items:baseline;gap:1.2rem;padding-bottom:1rem;border-bottom:1px solid var(--hair);">
+        <div class="stat" style="font-size:2.9rem;min-width:5.2em;">$15,000</div>
+        <div><div style="font-weight:700;font-size:1.02rem;">Sigma Phi Epsilon</div><div style="font-size:0.84rem;color:var(--ink-soft);line-height:1.45;">A single formal with Alpha Phi &#x2014; plus <strong>$10,000</strong> on a metal structure the same semester.</div></div>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:1.2rem;padding-top:1rem;">
+        <div class="stat" style="font-size:2.9rem;min-width:5.2em;">$20,000</div>
+        <div><div style="font-weight:700;font-size:1.02rem;">Sigma Nu</div><div style="font-size:0.84rem;color:var(--ink-soft);line-height:1.45;">A single party event.</div></div>
+      </div>
     </div>
-    <div class="reveal reveal-delay-2" style="padding-left:2.5rem;border-left:1px solid var(--hair);">
-      <div style="font-weight:700;font-size:1.15rem;color:var(--cardinal);margin-bottom:0.3rem;">Sigma Nu</div>
-      <div class="stat" style="font-size:3.6rem;line-height:1;">$20,000</div>
-      <div style="font-size:0.92rem;font-style:italic;color:var(--ink);margin-top:0.5rem;">on a single party event</div>
+    <div class="reveal reveal-delay-2 card-cardinal" style="padding:1.6rem 1.5rem;display:flex;flex-direction:column;justify-content:center;">
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.35rem;">Phi Psi &#x2014; an entire quarter</div>
+      <div class="stat" style="font-size:3.6rem;color:#fff;">$16,000</div>
+      <div style="font-size:0.96rem;color:#fff;line-height:1.5;margin-top:0.7rem;">What a peer chapter spends in one night, we make last three months.</div>
+      <div style="font-size:0.82rem;color:rgba(255,255,255,0.82);line-height:1.5;margin-top:1rem;border-top:1px solid rgba(255,255,255,0.25);padding-top:0.8rem;">A point of pride &#x2014; but as costs rise, not a sustainable foundation.</div>
     </div>
   </div>
-  <p class="reveal reveal-delay-3" style="font-size:0.88rem;color:var(--ink-soft);line-height:1.55;margin:0;max-width:96ch;border-top:1px solid var(--hair);padding-top:1rem;">At an average spending of $16k a quarter, Phi Psi spends on entire quarters on what peer chapters spend on single events. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</p>
   <div class="page-num">5</div>
 </div>
 
@@ -173,21 +178,21 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">The Solution</h2>
   <p class="subhead reveal reveal-delay-1">A permanent endowment: capital that compounds forever to help secure Phi Psi&#x2019;s future.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;flex:1;align-items:center;margin-top:0.5rem;">
-    <div class="reveal reveal-delay-1" style="padding:0 1.6rem 0 0;">
-      <div class="step-num-sm">01</div>
-      <div style="font-weight:700;font-size:1.1rem;color:var(--cardinal);margin:0.5rem 0 0.55rem;">Capital Is Permanent</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Principal can never be spent, meaning it is structurally impossible to lose on a bad semester or leadership change. Donors can give while confidently knowing their gift compounds permanently.</div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;flex:1;align-items:stretch;margin-top:0.8rem;">
+    <div class="reveal reveal-delay-1" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
+      <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">01</div>
+      <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Capital Is Permanent</div>
+      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Principal can never be spent &#x2014; structurally impossible to lose on a bad semester or leadership change. Donors give knowing their gift compounds permanently.</div>
     </div>
-    <div class="reveal reveal-delay-2" style="padding:0 1.6rem;border-left:1px solid var(--hair);">
-      <div class="step-num-sm">02</div>
-      <div style="font-weight:700;font-size:1.1rem;color:var(--cardinal);margin:0.5rem 0 0.55rem;">Returns Fund Operations</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">5% annual SMC payout, net of fees and inflation, yields $12,500/year, covering the annual dues shortfall, philanthropy, and programming in perpetuity with its purchasing power protected indefinitely.</div>
+    <div class="reveal reveal-delay-2" style="background:var(--cardinal);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;color:#fff;">
+      <div style="width:46px;height:46px;border-radius:50%;background:#fff;color:var(--cardinal);font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">02</div>
+      <div style="font-weight:700;font-size:1.12rem;margin-bottom:0.5rem;">Returns Fund Operations</div>
+      <div style="font-size:0.85rem;color:rgba(255,255,255,0.9);line-height:1.6;">A 5% annual SMC payout &#x2014; net of fees and inflation &#x2014; yields <strong style="color:#fff;">$12,500 a year</strong>, covering the dues shortfall, philanthropy, and programming in perpetuity.</div>
     </div>
-    <div class="reveal reveal-delay-3" style="padding:0 0 0 1.6rem;border-left:1px solid var(--hair);">
-      <div class="step-num-sm">03</div>
-      <div style="font-weight:700;font-size:1.1rem;color:var(--cardinal);margin:0.5rem 0 0.55rem;">Compounds Across Generations</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class creating an engine to cement the future of the organization.</div>
+    <div class="reveal reveal-delay-3" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
+      <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">03</div>
+      <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Compounds Across Generations</div>
+      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class &#x2014; an engine that cements the chapter&#x2019;s future.</div>
     </div>
   </div>
   <div class="page-num">6</div>
@@ -202,30 +207,29 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">Proven at Stanford</h2>
   <p class="subhead reveal reveal-delay-1">Student organizations, not just universities, have started to build permanent endowments.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;flex:1;align-items:center;">
-    <div class="reveal reveal-delay-1" style="padding:0 1.4rem;">
-      <div style="font-weight:700;font-size:1rem;color:var(--ink);line-height:1.25;min-height:2.5em;">Stanford Debate</div>
-      <div class="stat" style="font-size:2.3rem;color:var(--ink);margin-top:0.6rem;">$2,000,000</div>
-      <div style="font-size:0.78rem;font-style:italic;color:var(--ink-soft);margin-top:0.5rem;">Student org</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.05rem;">
+    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
+      <div><div style="font-weight:700;font-size:0.98rem;color:var(--ink);">Stanford Debate</div><div style="font-size:0.74rem;color:var(--ink-soft);">Student org</div></div>
+      <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:100%;height:100%;background:var(--ink);border-radius:5px;"></div></div>
+      <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$2,000,000</div>
     </div>
-    <div class="reveal reveal-delay-2" style="padding:0 1.4rem;border-left:1px solid var(--hair);">
-      <div style="font-weight:700;font-size:1rem;color:var(--ink);line-height:1.25;min-height:2.5em;">On-Call Caf&#xE9; (Student-Run)</div>
-      <div class="stat" style="font-size:2.3rem;color:var(--ink);margin-top:0.6rem;">$1,000,000</div>
-      <div style="font-size:0.78rem;font-style:italic;color:var(--ink-soft);margin-top:0.5rem;">Student-run Business</div>
+    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
+      <div><div style="font-weight:700;font-size:0.98rem;color:var(--ink);">On-Call Caf&#xE9; <span style="font-weight:400;color:var(--ink-soft);">(Student-Run)</span></div><div style="font-size:0.74rem;color:var(--ink-soft);">Student-run business</div></div>
+      <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:50%;height:100%;background:var(--ink);border-radius:5px;"></div></div>
+      <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$1,000,000</div>
     </div>
-    <div class="reveal reveal-delay-3" style="padding:0 1.4rem;border-left:1px solid var(--hair);">
-      <div style="font-weight:700;font-size:1rem;color:var(--ink);line-height:1.25;min-height:2.5em;">Stanford Ultimate Frisbee</div>
-      <div class="stat" style="font-size:2.3rem;color:var(--ink);margin-top:0.6rem;">$250,000</div>
-      <div style="font-size:0.78rem;font-style:italic;color:var(--ink-soft);margin-top:0.5rem;">Club sports</div>
+    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
+      <div><div style="font-weight:700;font-size:0.98rem;color:var(--ink);">Stanford Ultimate Frisbee</div><div style="font-size:0.74rem;color:var(--ink-soft);">Club sports</div></div>
+      <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:12.5%;height:100%;background:var(--ink);border-radius:5px;"></div></div>
+      <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$250,000</div>
     </div>
-    <div class="reveal reveal-delay-4" style="padding:0 1.4rem;border-left:1px solid var(--hair);">
-      <div style="font-weight:700;font-size:1rem;color:var(--cardinal);line-height:1.25;min-height:2.5em;">Phi Kappa Psi (Our Goal)</div>
-      <div class="stat" style="font-size:2.3rem;color:var(--cardinal);margin-top:0.6rem;">$250,000</div>
-      <div style="font-size:0.78rem;font-style:italic;color:var(--ink-soft);margin-top:0.5rem;">SMC minimum</div>
-      <div style="font-size:0.62rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--cardinal);margin-top:0.5rem;">Our Target</div>
+    <div class="reveal reveal-delay-4" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
+      <div><div style="font-weight:700;font-size:0.98rem;color:var(--cardinal);">Phi Kappa Psi <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#fff;background:var(--cardinal);padding:0.12rem 0.4rem;border-radius:3px;vertical-align:middle;">Our Goal</span></div><div style="font-size:0.74rem;color:var(--ink-soft);">SMC minimum</div></div>
+      <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:12.5%;height:100%;background:var(--cardinal);border-radius:5px;"></div></div>
+      <div style="font-weight:700;font-size:1.15rem;color:var(--cardinal);text-align:right;">$250,000</div>
     </div>
   </div>
-  <p class="reveal reveal-delay-4" style="font-size:0.86rem;color:var(--ink-soft);line-height:1.55;margin:0;border-top:1px solid var(--hair);padding-top:1rem;max-width:96ch;">Stanford endowments for student organizations are well-understood and utilized, and we want to do the same.</p>
+  <p class="reveal reveal-delay-4" style="font-size:0.86rem;color:var(--ink-soft);line-height:1.55;margin:0;border-top:1px solid var(--hair);padding-top:1rem;max-width:96ch;">Stanford endowments for student organizations are well-understood and utilized &#x2014; we&#x2019;re joining an established tradition, at the most accessible entry point.</p>
   <div class="page-num">7</div>
 </div>
 
