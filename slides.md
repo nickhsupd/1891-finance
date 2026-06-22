@@ -1,6 +1,7 @@
 ---
 theme: default
 title: 'Stanford Phi Psi'
+titleTemplate: '%s'
 author: 'Phi Kappa Psi — California Beta'
 fonts:
   sans: 'Source Sans 3'
