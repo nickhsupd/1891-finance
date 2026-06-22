@@ -178,21 +178,21 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">The Solution</h2>
   <p class="subhead reveal reveal-delay-1">A permanent endowment: capital that compounds forever to help secure Phi Psi&#x2019;s future.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;flex:1;align-items:stretch;margin-top:0.8rem;">
-    <div class="reveal reveal-delay-1" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
-      <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">01</div>
-      <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Capital Is Permanent</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Principal can never be spent, meaning it is structurally impossible to lose on a bad semester or leadership change. Donors can give while confidently knowing their gift compounds permanently.</div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;flex:1;align-items:stretch;margin-top:0.6rem;">
+    <div class="reveal reveal-delay-1" style="padding:0.4rem 1.9rem 0.4rem 0;">
+      <div style="font-size:2rem;font-weight:700;color:var(--cardinal);line-height:1;">01</div>
+      <div style="font-weight:700;font-size:1.18rem;color:var(--cardinal);margin:0.8rem 0 0.7rem;min-height:2.6em;">Capital Is Permanent</div>
+      <div style="font-size:0.88rem;color:var(--ink-soft);line-height:1.62;">Principal can never be spent, meaning it is structurally impossible to lose on a bad semester or leadership change. Donors can give while confidently knowing their gift compounds permanently.</div>
     </div>
-    <div class="reveal reveal-delay-2" style="background:var(--cardinal);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;color:#fff;">
-      <div style="width:46px;height:46px;border-radius:50%;background:#fff;color:var(--cardinal);font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">02</div>
-      <div style="font-weight:700;font-size:1.12rem;margin-bottom:0.5rem;">Returns Fund Operations</div>
-      <div style="font-size:0.85rem;color:rgba(255,255,255,0.9);line-height:1.6;">5% annual SMC payout, net of fees and inflation, yields <strong style="color:#fff;">$12,500/year</strong>, covering the annual dues shortfall, philanthropy, and programming in perpetuity with its purchasing power protected indefinitely.</div>
+    <div class="reveal reveal-delay-2" style="padding:0.4rem 1.9rem;border-left:1px solid var(--hair);">
+      <div style="font-size:2rem;font-weight:700;color:var(--cardinal);line-height:1;">02</div>
+      <div style="font-weight:700;font-size:1.18rem;color:var(--cardinal);margin:0.8rem 0 0.7rem;min-height:2.6em;">Returns Fund Operations</div>
+      <div style="font-size:0.88rem;color:var(--ink-soft);line-height:1.62;">5% annual SMC payout, net of fees and inflation, yields <strong style="color:var(--ink);">$12,500/year</strong>, covering the annual dues shortfall, philanthropy, and programming in perpetuity with its purchasing power protected indefinitely.</div>
     </div>
-    <div class="reveal reveal-delay-3" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
-      <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">03</div>
-      <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Compounds Across Generations</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class creating an engine to cement the future of the organization.</div>
+    <div class="reveal reveal-delay-3" style="padding:0.4rem 0 0.4rem 1.9rem;border-left:1px solid var(--hair);">
+      <div style="font-size:2rem;font-weight:700;color:var(--cardinal);line-height:1;">03</div>
+      <div style="font-weight:700;font-size:1.18rem;color:var(--cardinal);margin:0.8rem 0 0.7rem;min-height:2.6em;">Compounds Across Generations</div>
+      <div style="font-size:0.88rem;color:var(--ink-soft);line-height:1.62;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class creating an engine to cement the future of the organization.</div>
     </div>
   </div>
   <div class="page-num">6</div>
