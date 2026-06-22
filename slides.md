@@ -182,17 +182,17 @@ layout: default
     <div class="reveal reveal-delay-1" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
       <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">01</div>
       <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Capital Is Permanent</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Principal can never be spent &#x2014; structurally impossible to lose on a bad semester or leadership change. Donors give knowing their gift compounds permanently.</div>
+      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Principal can never be spent, meaning it is structurally impossible to lose on a bad semester or leadership change. Donors can give while confidently knowing their gift compounds permanently.</div>
     </div>
     <div class="reveal reveal-delay-2" style="background:var(--cardinal);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;color:#fff;">
       <div style="width:46px;height:46px;border-radius:50%;background:#fff;color:var(--cardinal);font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">02</div>
       <div style="font-weight:700;font-size:1.12rem;margin-bottom:0.5rem;">Returns Fund Operations</div>
-      <div style="font-size:0.85rem;color:rgba(255,255,255,0.9);line-height:1.6;">A 5% annual SMC payout &#x2014; net of fees and inflation &#x2014; yields <strong style="color:#fff;">$12,500 a year</strong>, covering the dues shortfall, philanthropy, and programming in perpetuity.</div>
+      <div style="font-size:0.85rem;color:rgba(255,255,255,0.9);line-height:1.6;">5% annual SMC payout, net of fees and inflation, yields <strong style="color:#fff;">$12,500/year</strong>, covering the annual dues shortfall, philanthropy, and programming in perpetuity with its purchasing power protected indefinitely.</div>
     </div>
     <div class="reveal reveal-delay-3" style="background:var(--sandstone);border-radius:12px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;">
       <div style="width:46px;height:46px;border-radius:50%;background:var(--cardinal);color:#fff;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-bottom:0.9rem;">03</div>
       <div style="font-weight:700;font-size:1.12rem;color:var(--ink);margin-bottom:0.5rem;">Compounds Across Generations</div>
-      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class &#x2014; an engine that cements the chapter&#x2019;s future.</div>
+      <div style="font-size:0.85rem;color:var(--ink-soft);line-height:1.6;">Every member who benefits becomes a future donor. The endowment grows stronger with each graduating class creating an engine to cement the future of the organization.</div>
     </div>
   </div>
   <div class="page-num">6</div>
