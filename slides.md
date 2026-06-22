@@ -26,8 +26,8 @@ head:
 <!-- Slide 1: Title -->
 <div style="position:absolute;inset:0;display:flex;">
   <div style="flex:0 0 44%;background:var(--cardinal);display:flex;flex-direction:column;justify-content:center;padding:0 3rem;">
-    <h1 class="reveal" style="font-family:'Playfair Display',serif;font-size:3.3rem;font-weight:700;line-height:1.12;margin:0;color:#fff;">Stanford<br/>Phi Psi<br/>Endowment</h1>
-    <div class="reveal reveal-delay-1" style="width:70px;height:4px;background:#C7A14A;border-radius:2px;margin-top:1.5rem;"></div>
+    <h1 style="font-family:'Playfair Display',serif;font-size:3.3rem;font-weight:700;line-height:1.12;margin:0;color:#fff;">Stanford<br/>Phi Psi<br/>Endowment</h1>
+    <div style="width:70px;height:4px;background:#C7A14A;border-radius:2px;margin-top:1.5rem;"></div>
   </div>
   <div style="flex:1;background-image:url(/chapter-group.jpg);background-size:cover;background-position:center 38%;"></div>
 </div>
