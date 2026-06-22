@@ -12,6 +12,7 @@ defaults:
   layout: default
 transition: fade
 layout: default
+download: '/phi-psi-endowment.pdf'
 head:
   - - meta
     - name: apple-mobile-web-app-capable
