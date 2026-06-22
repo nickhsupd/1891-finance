@@ -85,22 +85,24 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">Life at Phi Psi</h2>
   <p class="subhead reveal reveal-delay-1">We don&#x2019;t just live together: we go places, build things, and form deep bonds.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;flex:1;margin-top:1.1rem;">
-    <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;">
-      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/football.png);background-size:cover;background-position:center 25%;"></div>
-      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Football Games</div>
-    </div>
-    <div class="reveal reveal-delay-2" style="display:flex;flex-direction:column;">
-      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/costume-night.png);background-size:cover;background-position:center 22%;"></div>
-      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Bay to Breakers (Costume Marathon)</div>
-    </div>
-    <div class="reveal reveal-delay-3" style="display:flex;flex-direction:column;">
-      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/ski-trip.jpg);background-size:cover;background-position:center;"></div>
-      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Ski Trips</div>
-    </div>
-    <div class="reveal reveal-delay-4" style="display:flex;flex-direction:column;">
-      <div class="photo-frame" style="flex:1;border-bottom:4px solid var(--cardinal);background-image:url(/build-truck.png);background-size:cover;background-position:center;"></div>
-      <div style="font-weight:700;font-size:0.92rem;color:var(--cardinal);margin-top:0.6rem;line-height:1.3;">Builds (Building self-driving mini truck)</div>
+  <div style="flex:1;display:flex;align-items:center;margin-top:0.4rem;">
+    <div style="display:flex;gap:14px;width:100%;align-items:flex-start;">
+      <div class="reveal reveal-delay-1" style="flex:158 1 0;min-width:0;display:flex;flex-direction:column;">
+        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/football.png);background-size:cover;background-position:center 35%;"></div>
+        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Football Games</div>
+      </div>
+      <div class="reveal reveal-delay-2" style="flex:75 1 0;min-width:0;display:flex;flex-direction:column;">
+        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/costume-night.png);background-size:cover;background-position:center 30%;"></div>
+        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Bay to Breakers (Costume Marathon)</div>
+      </div>
+      <div class="reveal reveal-delay-3" style="flex:133 1 0;min-width:0;display:flex;flex-direction:column;">
+        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/ski-trip.jpg);background-size:cover;background-position:center;"></div>
+        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Ski Trips</div>
+      </div>
+      <div class="reveal reveal-delay-4" style="flex:160 1 0;min-width:0;display:flex;flex-direction:column;">
+        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/build-truck.png);background-size:cover;background-position:center;"></div>
+        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Builds (Building self-driving mini truck)</div>
+      </div>
     </div>
   </div>
   <div class="page-num">3</div>
@@ -275,29 +277,29 @@ layout: default
   <p class="subhead reveal reveal-delay-1">Donors will be honored alongside three milestones that define California Beta.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
-    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:110px 1fr 210px;gap:1.4rem;align-items:center;padding:0.55rem 0;border-bottom:1px solid var(--hair);">
+    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
       <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">135</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">California Beta</div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Chartered Dec 18, 1891 (1881). Cal Beta and Alpha were the only &#x3A6;&#x39A;&#x3A8; chapters west of Kansas until Cal Gamma / Berkeley chartered in 1899.</div>
       </div>
-      <div class="photo-frame" style="height:84px;background-image:url(/charter.jpg);background-size:cover;background-position:center 30%;"></div>
+      <div class="photo-frame" style="height:108px;background:#efe9da;background-image:url(/charter.jpg);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
     </div>
-    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:110px 1fr 210px;gap:1.4rem;align-items:center;padding:0.55rem 0;border-bottom:1px solid var(--hair);">
+    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
       <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">50</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--gold);">&#183; 1976&#x2013;78 ERA</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 1976: Carlos Hernandez, Mark Reinecke, and Allen Amen rebuilt the chapter from scratch, earned colony status, and initiated everyone in 1978.</div>
       </div>
-      <div class="photo-frame" style="height:84px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
+      <div class="photo-frame" style="height:108px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
     </div>
-    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:110px 1fr 210px;gap:1.4rem;align-items:center;padding:0.55rem 0;">
+    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
       <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">25</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--gold);">&#183; FALL 2002</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 2002: California Beta moved into 592 Mayfield Drive, the chapter&#x2019;s home for a quarter century and the place where every modern Cal Beta memory was made.</div>
       </div>
-      <div class="photo-frame" style="height:84px;background-image:url(/alumni-1978.jpg);background-size:cover;background-position:center;"></div>
+      <div class="photo-frame" style="height:108px;background-image:url(/alumni-1978.jpg);background-size:cover;background-position:center;"></div>
     </div>
   </div>
   <div style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem;">Endowment donors will be formally recognized at the Founder&#x2019;s Day celebration.</div>
