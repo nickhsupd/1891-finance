@@ -278,30 +278,40 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.5rem;color:var(--cardinal);margin:0;">Founder&#x2019;s Day Donor Gala</h2>
   <p class="subhead reveal reveal-delay-1">Donors will be honored alongside three milestones that define California Beta.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
-    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
-      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">135</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
-      <div>
-        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">California Beta</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:0.6rem;">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem;">
+      <div class="reveal reveal-delay-1 photo-frame" style="height:120px;background:#efe9da;background-image:url(/charter.jpg);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+      <div class="reveal reveal-delay-2 photo-frame" style="height:120px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
+      <div class="reveal reveal-delay-3 photo-frame" style="height:120px;background-image:url(/alumni-1978.jpg);background-size:cover;background-position:center;"></div>
+    </div>
+    <div style="position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem;margin-top:1rem;">
+      <div style="position:absolute;left:16.6%;right:16.6%;top:8px;height:2px;background:var(--cardinal);opacity:0.3;"></div>
+      <div class="reveal reveal-delay-1" style="text-align:center;position:relative;">
+        <div style="width:18px;height:18px;border-radius:50%;background:var(--cardinal);margin:0 auto;border:3px solid #fff;box-shadow:0 0 0 2px var(--cardinal);"></div>
+        <div style="display:flex;align-items:baseline;justify-content:center;gap:0.45rem;margin-top:0.7rem;"><span class="step-num" style="font-size:3.1rem;">135</span><span style="font-size:0.72rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</span></div>
+      </div>
+      <div class="reveal reveal-delay-2" style="text-align:center;position:relative;">
+        <div style="width:18px;height:18px;border-radius:50%;background:var(--cardinal);margin:0 auto;border:3px solid #fff;box-shadow:0 0 0 2px var(--cardinal);"></div>
+        <div style="display:flex;align-items:baseline;justify-content:center;gap:0.45rem;margin-top:0.7rem;"><span class="step-num" style="font-size:3.1rem;">50</span><span style="font-size:0.72rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</span></div>
+      </div>
+      <div class="reveal reveal-delay-3" style="text-align:center;position:relative;">
+        <div style="width:18px;height:18px;border-radius:50%;background:var(--cardinal);margin:0 auto;border:3px solid #fff;box-shadow:0 0 0 2px var(--cardinal);"></div>
+        <div style="display:flex;align-items:baseline;justify-content:center;gap:0.45rem;margin-top:0.7rem;"><span class="step-num" style="font-size:3.1rem;">25</span><span style="font-size:0.72rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</span></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem;margin-top:0.7rem;">
+      <div class="reveal reveal-delay-1" style="text-align:center;">
+        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.3rem;">California Beta</div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Chartered Dec 18, 1891 (1881). Cal Beta and Alpha were the only &#x3A6;&#x39A;&#x3A8; chapters west of Kansas until Cal Gamma / Berkeley chartered in 1899.</div>
       </div>
-      <div class="photo-frame" style="height:108px;background:#efe9da;background-image:url(/charter.jpg);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
-    </div>
-    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
-      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">50</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
-      <div>
-        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; 1976&#x2013;78 ERA</span></div>
+      <div class="reveal reveal-delay-2" style="text-align:center;">
+        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.3rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; 1976&#x2013;78 ERA</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 1976: Carlos Hernandez, Mark Reinecke, and Allen Amen rebuilt the chapter from scratch, earned colony status, and initiated everyone in 1978.</div>
       </div>
-      <div class="photo-frame" style="height:108px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
-    </div>
-    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
-      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">25</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
-      <div>
-        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; FALL 2002</span></div>
+      <div class="reveal reveal-delay-3" style="text-align:center;">
+        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.3rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; FALL 2002</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 2002: California Beta moved into 592 Mayfield Drive, the chapter&#x2019;s home for a quarter century and the place where every modern Cal Beta memory was made.</div>
       </div>
-      <div class="photo-frame" style="height:108px;background-image:url(/alumni-1978.jpg);background-size:cover;background-position:center;"></div>
     </div>
   </div>
   <div style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem;">Endowment donors will be formally recognized at the Founder&#x2019;s Day celebration.</div>
