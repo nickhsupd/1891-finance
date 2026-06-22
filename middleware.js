@@ -36,12 +36,12 @@ function unlockPage(redirect, opts = {}) {
 <title>Stanford Phi Psi Endowment</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; height: 100%; }
   body {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Source Sans 3', system-ui, sans-serif;
     background: #fff;
     color: #2E2D29;
     display: flex;
@@ -64,12 +64,11 @@ function unlockPage(redirect, opts = {}) {
     margin: 0 0 0.6rem;
   }
   h1 {
-    font-family: 'Playfair Display', Georgia, serif;
     font-weight: 700;
-    font-size: 2.4rem;
-    margin: 0 0 0.5rem;
+    font-size: 1.6rem;
+    margin: 0 0 2.5rem;
     letter-spacing: -0.01em;
-    color: #2E2D29;
+    color: #8C1515;
   }
   .subtitle {
     color: #53534e;
@@ -124,9 +123,7 @@ function unlockPage(redirect, opts = {}) {
 </head>
 <body>
 <main>
-<p class="eyebrow">Phi Kappa Psi &#183; California Beta</p>
-<h1>Stanford Phi Psi Endowment</h1>
-<p class="subtitle">For brothers and alumni</p>
+<h1>Phi Kappa Psi &#8212; California Beta</h1>
 <form method="POST" action="/_unlock" autocomplete="off">
 <input type="hidden" name="redirect" value="${safeRedir}">
 <input type="password" name="password" placeholder="Enter password" autofocus required>
