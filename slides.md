@@ -73,7 +73,7 @@ layout: default
         <div style="padding:0.42rem 0;color:var(--ink-soft);">And more people doing amazing things from launching satellites to building their own startups</div>
       </div>
     </div>
-    <div class="reveal reveal-delay-3 photo-frame" style="height:280px;border-bottom:5px solid var(--cardinal);background-image:url(/social-night.png);background-size:cover;background-position:center 30%;"></div>
+    <div class="reveal reveal-delay-3 photo-frame" style="height:280px;border-bottom:5px solid var(--cardinal);background-image:url(/social-night.jpg);background-size:cover;background-position:center 30%;"></div>
   </div>
   <div class="page-num">2</div>
 </div>
@@ -88,16 +88,16 @@ layout: default
   <p class="subhead reveal reveal-delay-1">We don&#x2019;t just live together: we go places, build things, and form deep bonds.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
   <div style="display:grid;grid-template-columns:1.05fr 1.05fr 0.9fr;grid-template-rows:1.25fr 1fr;gap:14px;flex:1;margin-top:0.9rem;grid-template-areas:'football football costume' 'ski build costume';">
-    <div class="reveal reveal-delay-2 photo-frame" style="grid-area:costume;position:relative;background-image:url(/costume-night.png);background-size:cover;background-position:center 45%;">
+    <div class="reveal reveal-delay-2 photo-frame" style="grid-area:costume;position:relative;background-image:url(/costume-night.jpg);background-size:cover;background-position:center 45%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.88rem;padding:0.45rem 1rem;border-top-right-radius:8px;">Bay to Breakers (Costume Marathon)</div>
     </div>
-    <div class="reveal reveal-delay-1 photo-frame" style="grid-area:football;position:relative;background-image:url(/football.png);background-size:cover;background-position:center 42%;">
+    <div class="reveal reveal-delay-1 photo-frame" style="grid-area:football;position:relative;background-image:url(/football.jpg);background-size:cover;background-position:center 42%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Football Games</div>
     </div>
     <div class="reveal reveal-delay-3 photo-frame" style="grid-area:ski;position:relative;background-image:url(/ski-trip.jpg);background-size:cover;background-position:center 82%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.88rem;padding:0.45rem 1rem;border-top-right-radius:8px;">Ski Trips</div>
     </div>
-    <div class="reveal reveal-delay-4 photo-frame" style="grid-area:build;position:relative;background-image:url(/build-truck.png);background-size:cover;background-position:center 50%;">
+    <div class="reveal reveal-delay-4 photo-frame" style="grid-area:build;position:relative;background-image:url(/build-truck.jpg);background-size:cover;background-position:center 50%;">
       <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.88rem;padding:0.45rem 1rem;border-top-right-radius:8px;">Builds (Building self-driving mini truck)</div>
     </div>
   </div>
@@ -165,7 +165,7 @@ layout: default
       </div>
     </div>
     <div class="reveal reveal-delay-2 card-cardinal" style="padding:1.6rem 1.5rem;display:flex;flex-direction:column;justify-content:center;">
-      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.3rem;">Phi Psi &#x2014; average per quarter</div>
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.3rem;">Phi Psi &#x2014; total spend per quarter</div>
       <div class="stat" style="font-size:3.4rem;color:#fff;">$16,000</div>
       <div style="font-size:0.95rem;color:#fff;line-height:1.55;margin-top:0.8rem;">Phi Psi spends in an entire quarter what peer chapters spend on a single event. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</div>
     </div>
@@ -294,7 +294,7 @@ layout: default
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; 1976&#x2013;78 ERA</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 1976: Carlos Hernandez, Mark Reinecke, and Allen Amen rebuilt the chapter from scratch, earned colony status, and initiated everyone in 1978.</div>
       </div>
-      <div class="photo-frame" style="height:108px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
+      <div class="photo-frame" style="height:108px;background-image:url(/refounding.jpg);background-size:cover;background-position:center;"></div>
     </div>
     <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
       <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">25</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>

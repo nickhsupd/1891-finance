@@ -38,8 +38,22 @@ function triggerReveals(slideNo) {
   })
 }
 
-watch(currentSlideNo, (n) => { triggerReveals(n) })
-onMounted(() => { setTimeout(() => triggerReveals(currentSlideNo.value), 300) })
+// Reveals are visible by default; only "arm" the entrance animation in the
+// interactive single-slide view (never in /print export, so the PDF isn't blank).
+function isExportView() {
+  return isPrintMode.value
+    || location.pathname.startsWith('/print')
+    || location.search.includes('print')
+}
+watch(currentSlideNo, (n) => {
+  if (document.documentElement.classList.contains('reveals-armed')) triggerReveals(n)
+})
+onMounted(() => {
+  if (!isExportView()) {
+    document.documentElement.classList.add('reveals-armed')
+    setTimeout(() => triggerReveals(currentSlideNo.value), 300)
+  }
+})
 
 // ── Slide View Analytics ──
 const analytics = {}

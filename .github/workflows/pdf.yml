@@ -1,0 +1,48 @@
+name: Regenerate deck PDF
+
+# Keeps public/phi-psi-endowment.pdf in sync with the deck, with images capped
+# so the download stays small. Heavy deps (Chromium, sharp) are installed only
+# here — never in package.json — so Vercel builds stay lean.
+#
+# Dormant until this repo has a GitHub remote. Connect one and push to enable.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'slides.md'
+      - 'style.css'
+      - 'global-top.vue'
+      - 'public/**'
+      - 'scripts/export-pdf.mjs'
+      - '.github/workflows/pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci
+      - name: Install export tools (not tracked in package.json)
+        run: npm i --no-save playwright-chromium sharp
+      - run: npx playwright install --with-deps chromium
+      - name: Regenerate PDF (and re-optimize images)
+        run: node scripts/export-pdf.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/phi-psi-endowment.pdf public/*.jpg public/*.jpeg public/*.png 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No PDF/image changes to commit."
+          else
+            git commit -m "chore: regenerate deck PDF [skip ci]"
+            git push
+          fi

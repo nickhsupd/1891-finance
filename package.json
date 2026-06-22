@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "slidev",
     "slides:build": "slidev build",
-    "slides:export": "slidev export"
+    "slides:export": "slidev export",
+    "pdf": "node scripts/export-pdf.mjs"
   },
   "keywords": [],
   "author": "",

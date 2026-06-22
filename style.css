@@ -132,13 +132,16 @@
 }
 
 /* ── Reveal Animations ── */
-.reveal {
+/* Visible by default (so PDF export / no-JS always shows content). The
+   entrance animation is "armed" by JS only in the interactive single-slide view. */
+.reveal { opacity: 1; transform: none; }
+html.reveals-armed .reveal {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
               transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.reveal.is-visible {
+html.reveals-armed .reveal.is-visible {
   opacity: 1;
   transform: none;
 }
