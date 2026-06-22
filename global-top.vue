@@ -12,48 +12,10 @@
 </template>
 
 <script setup>
-import { watch, nextTick, onMounted, onUnmounted } from 'vue'
+import { watch, onMounted, onUnmounted } from 'vue'
 import { useNav } from '@slidev/client'
 
 const { currentSlideNo, total, go, isPrintMode } = useNav()
-
-// ── Reveal Animation Trigger ──
-function triggerReveals(slideNo) {
-  nextTick(() => {
-    document.querySelectorAll('.bar-fill').forEach(bar => {
-      bar.style.height = '0'
-    })
-    document.querySelectorAll('.reveal.is-visible').forEach(el => {
-      el.classList.remove('is-visible')
-    })
-    nextTick(() => {
-      const activeWrapper = document.querySelector('.slidev-page-' + slideNo)
-      if (activeWrapper) {
-        activeWrapper.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'))
-        activeWrapper.querySelectorAll('.bar-chart.is-visible .bar-fill').forEach((bar, i) => {
-          setTimeout(() => { bar.style.height = bar.dataset.h }, i * 100)
-        })
-      }
-    })
-  })
-}
-
-// Reveals are visible by default; only "arm" the entrance animation in the
-// interactive single-slide view (never in /print export, so the PDF isn't blank).
-function isExportView() {
-  return isPrintMode.value
-    || location.pathname.startsWith('/print')
-    || location.search.includes('print')
-}
-watch(currentSlideNo, (n) => {
-  if (document.documentElement.classList.contains('reveals-armed')) triggerReveals(n)
-})
-onMounted(() => {
-  if (!isExportView()) {
-    document.documentElement.classList.add('reveals-armed')
-    setTimeout(() => triggerReveals(currentSlideNo.value), 300)
-  }
-})
 
 // ── Slide View Analytics ──
 const analytics = {}
