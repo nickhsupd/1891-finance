@@ -214,7 +214,7 @@ layout: default
       <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$2,000,000</div>
     </div>
     <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
-      <div><div style="font-weight:700;font-size:0.98rem;color:var(--ink);">On-Call Caf&#xE9; <span style="font-weight:400;color:var(--ink-soft);">(Student-Run)</span></div><div style="font-size:0.74rem;color:var(--ink-soft);">Student-run business</div></div>
+      <div><div style="font-weight:700;font-size:0.98rem;color:var(--ink);">On-Call Caf&#xE9; <span style="font-weight:400;color:var(--ink-soft);">(Student-Run)</span></div><div style="font-size:0.74rem;color:var(--ink-soft);">Student-run Business</div></div>
       <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:50%;height:100%;background:var(--ink);border-radius:5px;"></div></div>
       <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$1,000,000</div>
     </div>
@@ -224,12 +224,12 @@ layout: default
       <div style="font-weight:700;font-size:1.15rem;color:var(--ink);text-align:right;">$250,000</div>
     </div>
     <div class="reveal reveal-delay-4" style="display:grid;grid-template-columns:215px 1fr 130px;gap:1rem;align-items:center;">
-      <div><div style="font-weight:700;font-size:0.98rem;color:var(--cardinal);">Phi Kappa Psi <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#fff;background:var(--cardinal);padding:0.12rem 0.4rem;border-radius:3px;vertical-align:middle;">Our Goal</span></div><div style="font-size:0.74rem;color:var(--ink-soft);">SMC minimum</div></div>
+      <div><div style="font-size:0.56rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#fff;background:var(--cardinal);padding:0.1rem 0.4rem;border-radius:3px;display:inline-block;margin-bottom:0.25rem;">Our Target</div><div style="font-weight:700;font-size:0.98rem;color:var(--cardinal);">Phi Kappa Psi (Our Goal)</div><div style="font-size:0.74rem;color:var(--ink-soft);">SMC minimum</div></div>
       <div style="background:#EAEAEA;border-radius:5px;height:30px;"><div style="width:12.5%;height:100%;background:var(--cardinal);border-radius:5px;"></div></div>
       <div style="font-weight:700;font-size:1.15rem;color:var(--cardinal);text-align:right;">$250,000</div>
     </div>
   </div>
-  <p class="reveal reveal-delay-4" style="font-size:0.86rem;color:var(--ink-soft);line-height:1.55;margin:0;border-top:1px solid var(--hair);padding-top:1rem;max-width:96ch;">Stanford endowments for student organizations are well-understood and utilized &#x2014; we&#x2019;re joining an established tradition, at the most accessible entry point.</p>
+  <p class="reveal reveal-delay-4" style="font-size:0.86rem;color:var(--ink-soft);line-height:1.55;margin:0;border-top:1px solid var(--hair);padding-top:1rem;max-width:96ch;">Stanford endowments for student organizations are well-understood and utilized, and we want to do the same.</p>
   <div class="page-num">7</div>
 </div>
 
