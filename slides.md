@@ -85,24 +85,18 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">Life at Phi Psi</h2>
   <p class="subhead reveal reveal-delay-1">We don&#x2019;t just live together: we go places, build things, and form deep bonds.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="flex:1;display:flex;align-items:center;margin-top:0.4rem;">
-    <div style="display:flex;gap:14px;width:100%;align-items:flex-start;">
-      <div class="reveal reveal-delay-1" style="flex:158 1 0;min-width:0;display:flex;flex-direction:column;">
-        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/football.png);background-size:cover;background-position:center 35%;"></div>
-        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Football Games</div>
-      </div>
-      <div class="reveal reveal-delay-2" style="flex:75 1 0;min-width:0;display:flex;flex-direction:column;">
-        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/costume-night.png);background-size:cover;background-position:center 30%;"></div>
-        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Bay to Breakers (Costume Marathon)</div>
-      </div>
-      <div class="reveal reveal-delay-3" style="flex:133 1 0;min-width:0;display:flex;flex-direction:column;">
-        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/ski-trip.jpg);background-size:cover;background-position:center;"></div>
-        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Ski Trips</div>
-      </div>
-      <div class="reveal reveal-delay-4" style="flex:160 1 0;min-width:0;display:flex;flex-direction:column;">
-        <div class="photo-frame" style="height:160px;border-bottom:4px solid var(--cardinal);background-image:url(/build-truck.png);background-size:cover;background-position:center;"></div>
-        <div style="font-weight:700;font-size:0.8rem;color:var(--cardinal);margin-top:0.5rem;line-height:1.25;">Builds (Building self-driving mini truck)</div>
-      </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;flex:1;margin-top:0.9rem;">
+    <div class="reveal reveal-delay-1 photo-frame" style="position:relative;background-image:url(/football.png);background-size:cover;background-position:center 42%;">
+      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Football Games</div>
+    </div>
+    <div class="reveal reveal-delay-2 photo-frame" style="position:relative;background-image:url(/costume-night.png);background-size:cover;background-position:center 62%;">
+      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Bay to Breakers (Costume Marathon)</div>
+    </div>
+    <div class="reveal reveal-delay-3 photo-frame" style="position:relative;background-image:url(/ski-trip.jpg);background-size:cover;background-position:center 55%;">
+      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Ski Trips</div>
+    </div>
+    <div class="reveal reveal-delay-4 photo-frame" style="position:relative;background-image:url(/build-truck.png);background-size:cover;background-position:center 50%;">
+      <div style="position:absolute;left:0;bottom:0;background:var(--cardinal);color:#fff;font-weight:700;font-size:0.9rem;padding:0.45rem 1.1rem;border-top-right-radius:8px;">Builds (Building self-driving mini truck)</div>
     </div>
   </div>
   <div class="page-num">3</div>
