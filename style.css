@@ -124,11 +124,11 @@
   line-height: 1;
 }
 
-/* Photo frame motif — thin cardinal rule on one edge */
+/* Photo frame motif — thin cardinal rule on one edge.
+   No box-shadow: Chromium's PDF export rasterizes soft shadows as hard gray boxes. */
 .photo-frame {
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(46,45,41,0.18);
 }
 
 /* ── Reveal Animations ── */
