@@ -3,9 +3,10 @@ theme: default
 title: 'Stanford Phi Psi Endowment'
 author: 'Phi Kappa Psi — California Beta'
 fonts:
-  sans: 'Inter'
-  serif: 'Playfair Display'
+  sans: 'Source Sans 3'
+  serif: 'Source Serif 4'
   mono: 'JetBrains Mono'
+  weights: '400,600,700,900'
   provider: google
 defaults:
   layout: default
@@ -26,8 +27,8 @@ head:
 <!-- Slide 1: Title -->
 <div style="position:absolute;inset:0;display:flex;">
   <div style="flex:0 0 44%;background:var(--cardinal);display:flex;flex-direction:column;justify-content:center;padding:0 3rem;">
-    <h1 style="font-family:'Playfair Display',serif;font-size:3.3rem;font-weight:700;line-height:1.12;margin:0;color:#fff;">Stanford<br/>Phi Psi<br/>Endowment</h1>
-    <div style="width:70px;height:4px;background:#C7A14A;border-radius:2px;margin-top:1.5rem;"></div>
+    <h1 style="font-family:'Source Sans 3',sans-serif;font-size:3.3rem;font-weight:700;line-height:1.12;margin:0;color:#fff;">Stanford<br/>Phi Psi<br/>Endowment</h1>
+    <div style="width:70px;height:4px;background:#fff;border-radius:2px;margin-top:1.5rem;"></div>
   </div>
   <div style="flex:1;background-image:url(/chapter-group.jpg);background-size:cover;background-position:center 38%;"></div>
 </div>
@@ -43,19 +44,19 @@ layout: default
   <!-- Hero stat band -->
   <div style="display:grid;grid-template-columns:repeat(4,1fr);margin:1.5rem 0 1.6rem;">
     <div class="reveal reveal-delay-1" style="text-align:center;padding:0 0.5rem;">
-      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">65</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">65</div>
       <div class="stat-label" style="margin-top:0.5rem;">Active Members</div>
     </div>
     <div class="reveal reveal-delay-2" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
-      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--gold);line-height:1;">3.91</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">3.91</div>
       <div class="stat-label" style="margin-top:0.5rem;">Chapter GPA</div>
     </div>
     <div class="reveal reveal-delay-3" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
-      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">12%</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">12%</div>
       <div class="stat-label" style="margin-top:0.5rem;">First-Gen, Low Income</div>
     </div>
     <div class="reveal reveal-delay-4" style="text-align:center;padding:0 0.5rem;border-left:1px solid var(--hair);">
-      <div style="font-family:'Playfair Display',serif;font-size:4rem;font-weight:700;color:var(--gold);line-height:1;">50%</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:4rem;font-weight:700;color:var(--cardinal);line-height:1;">50%</div>
       <div class="stat-label" style="margin-top:0.5rem;">On Financial Aid</div>
     </div>
   </div>
@@ -221,7 +222,7 @@ layout: default
       <div style="font-weight:700;font-size:1rem;color:var(--cardinal);line-height:1.25;min-height:2.5em;">Phi Kappa Psi (Our Goal)</div>
       <div class="stat" style="font-size:2.3rem;color:var(--cardinal);margin-top:0.6rem;">$250,000</div>
       <div style="font-size:0.78rem;font-style:italic;color:var(--ink-soft);margin-top:0.5rem;">SMC minimum</div>
-      <div style="font-size:0.62rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-top:0.5rem;">Our Target</div>
+      <div style="font-size:0.62rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--cardinal);margin-top:0.5rem;">Our Target</div>
     </div>
   </div>
   <p class="reveal reveal-delay-4" style="font-size:0.86rem;color:var(--ink-soft);line-height:1.55;margin:0;border-top:1px solid var(--hair);padding-top:1rem;max-width:96ch;">Stanford endowments for student organizations are well-understood and utilized, and we want to do the same.</p>
@@ -282,7 +283,7 @@ layout: default
     <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
       <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">50</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
-        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--gold);">&#183; 1976&#x2013;78 ERA</span></div>
+        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; 1976&#x2013;78 ERA</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 1976: Carlos Hernandez, Mark Reinecke, and Allen Amen rebuilt the chapter from scratch, earned colony status, and initiated everyone in 1978.</div>
       </div>
       <div class="photo-frame" style="height:108px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
@@ -290,7 +291,7 @@ layout: default
     <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
       <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">25</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
-        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--gold);">&#183; FALL 2002</span></div>
+        <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; FALL 2002</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 2002: California Beta moved into 592 Mayfield Drive, the chapter&#x2019;s home for a quarter century and the place where every modern Cal Beta memory was made.</div>
       </div>
       <div class="photo-frame" style="height:108px;background-image:url(/alumni-1978.jpg);background-size:cover;background-position:center;"></div>
@@ -307,11 +308,11 @@ layout: default
 <!-- Slide 10: Donation Deadline -->
 <div style="position:absolute;inset:0;display:flex;">
   <div style="flex:0 0 50%;background:var(--cardinal);display:flex;flex-direction:column;justify-content:center;padding:0 3rem;color:#fff;">
-    <div class="reveal" style="font-size:0.74rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.7rem;">Donation Deadline</div>
-    <h2 class="reveal reveal-delay-1" style="font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:700;line-height:1.02;margin:0;color:#fff;">August 31, 2026</h2>
-    <div class="reveal reveal-delay-1" style="width:70px;height:3px;background:var(--gold);border-radius:2px;margin:1.1rem 0;"></div>
+    <div class="reveal" style="font-size:0.74rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.85);margin-bottom:0.7rem;">Donation Deadline</div>
+    <h2 class="reveal reveal-delay-1" style="font-family:'Source Sans 3',sans-serif;font-size:3.2rem;font-weight:700;line-height:1.02;margin:0;color:#fff;">August 31, 2026</h2>
+    <div class="reveal reveal-delay-1" style="width:70px;height:3px;background:#fff;border-radius:2px;margin:1.1rem 0;"></div>
     <p class="reveal reveal-delay-2" style="font-size:1rem;color:#f3e7d8;line-height:1.55;margin:0;max-width:42ch;">Pledges committed by August 31st to activate the SMC vehicle for the 2026&#x2013;27 year.</p>
-    <div class="reveal reveal-delay-3" style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--gold);margin-top:1.4rem;">$130,000 remaining to reach the goal</div>
+    <div class="reveal reveal-delay-3" style="font-family:'Source Sans 3',sans-serif;font-size:1.5rem;font-weight:700;color:#fff;margin-top:1.4rem;">$130,000 remaining to reach the goal</div>
   </div>
   <div style="flex:1;position:relative;background-image:url(/house.jpg);background-size:cover;background-position:center 22%;">
     <div style="position:absolute;right:1rem;bottom:0.8rem;font-size:0.78rem;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.6);">Phi Psi &#43; Andrew Luck</div>
@@ -362,27 +363,27 @@ layout: default
 <div style="position:absolute;inset:0;padding:2.4rem 3.5rem;display:flex;flex-direction:column;color:#fff;">
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:#fff;margin:0;">Stanford Management Company</h2>
   <p class="reveal reveal-delay-1" style="font-size:0.98rem;color:rgba(255,255,255,0.72);line-height:1.5;margin:0.45rem 0 0;">The same institution that manages Stanford University&#x2019;s $36B+ endowment.</p>
-  <div class="reveal reveal-delay-1" style="height:3px;background:var(--gold);border-radius:2px;margin-top:0.9rem;"></div>
+  <div class="reveal reveal-delay-1" style="height:3px;background:rgba(255,255,255,0.55);border-radius:2px;margin-top:0.9rem;"></div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;flex:1;align-items:center;">
     <div class="reveal reveal-delay-1" style="padding:0 1.8rem 0 0;">
-      <div style="font-family:'Playfair Display',serif;font-size:3.6rem;font-weight:700;color:var(--gold);line-height:1;">$36B+</div>
-      <div style="width:44px;height:2px;background:var(--gold);margin:0.7rem 0;"></div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:3.6rem;font-weight:700;color:#fff;line-height:1;">$36B+</div>
+      <div style="width:44px;height:2px;background:rgba(255,255,255,0.55);margin:0.7rem 0;"></div>
       <div style="font-weight:700;font-size:1rem;color:#fff;">SMC Assets Under Management</div>
       <div style="font-size:0.82rem;font-style:italic;color:rgba(255,255,255,0.6);margin-top:0.3rem;">Stanford University&#x2019;s endowment</div>
     </div>
     <div class="reveal reveal-delay-2" style="padding:0 1.8rem;border-left:1px solid rgba(255,255,255,0.18);">
-      <div style="font-family:'Playfair Display',serif;font-size:3.6rem;font-weight:700;color:var(--gold);line-height:1;">5%</div>
-      <div style="width:44px;height:2px;background:var(--gold);margin:0.7rem 0;"></div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:3.6rem;font-weight:700;color:#fff;line-height:1;">5%</div>
+      <div style="width:44px;height:2px;background:rgba(255,255,255,0.55);margin:0.7rem 0;"></div>
       <div style="font-weight:700;font-size:1rem;color:#fff;">Annual Payout Rate</div>
       <div style="font-size:0.82rem;font-style:italic;color:rgba(255,255,255,0.6);margin-top:0.3rem;">Net of fees and inflation</div>
     </div>
     <div class="reveal reveal-delay-3" style="padding:0 0 0 1.8rem;border-left:1px solid rgba(255,255,255,0.18);">
-      <div style="font-family:'Playfair Display',serif;font-size:3.6rem;font-weight:700;color:var(--gold);line-height:1;">$12,500</div>
-      <div style="width:44px;height:2px;background:var(--gold);margin:0.7rem 0;"></div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:3.6rem;font-weight:700;color:#fff;line-height:1;">$12,500</div>
+      <div style="width:44px;height:2px;background:rgba(255,255,255,0.55);margin:0.7rem 0;"></div>
       <div style="font-weight:700;font-size:1rem;color:#fff;">Our Annual Distribution</div>
       <div style="font-size:0.82rem;font-style:italic;color:rgba(255,255,255,0.6);margin-top:0.3rem;">On $250,000, in perpetuity</div>
     </div>
   </div>
-  <p class="reveal reveal-delay-3" style="font-size:0.86rem;color:rgba(255,255,255,0.75);line-height:1.55;margin:0;border-top:1px solid rgba(255,255,255,0.18);padding-top:1rem;max-width:100ch;"><strong style="color:var(--gold);">$12,500/year</strong> covers the full annual shortfall ($10,992) when Stanford&#x2019;s support program falls short, with the principal always remaining untouched.</p>
+  <p class="reveal reveal-delay-3" style="font-size:0.86rem;color:rgba(255,255,255,0.75);line-height:1.55;margin:0;border-top:1px solid rgba(255,255,255,0.18);padding-top:1rem;max-width:100ch;"><strong style="color:#fff;">$12,500/year</strong> covers the full annual shortfall ($10,992) when Stanford&#x2019;s support program falls short, with the principal always remaining untouched.</p>
   <div style="position:absolute;right:1.4rem;bottom:1rem;font-size:0.72rem;color:rgba(255,255,255,0.5);">12</div>
 </div>

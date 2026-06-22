@@ -1,19 +1,20 @@
 /* ── Phi Kappa Psi Endowment — Stanford Collegiate Design System ── */
 
 :root {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+  /* Stanford official typefaces (identity.stanford.edu) */
+  --font-sans: 'Source Sans 3', 'Source Sans Pro', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
 
-  /* Stanford Collegiate palette */
-  --cardinal: #8C1515;       /* Stanford cardinal — dominant accent */
-  --cardinal-dark: #5E0B0B;  /* deep cardinal for dark panels */
-  --ink: #2E2D29;            /* Stanford black (warm near-black) */
-  --ink-soft: #53534e;       /* secondary text */
-  --sandstone: #F4F0E6;      /* warm light panel */
-  --sand-line: #E0D9C7;      /* hairline on sandstone */
+  /* Stanford official palette (identity.stanford.edu/design-elements/color) */
+  --cardinal: #8C1515;       /* Cardinal Red — primary */
+  --cardinal-dark: #820000;  /* Cardinal Red Dark */
+  --cardinal-light: #B83A4B; /* Cardinal Red Light */
+  --ink: #2E2D29;            /* Stanford Black */
+  --ink-soft: #53565A;       /* Cool Grey — secondary text */
+  --sandstone: #F4F4F4;      /* light grey panel (fog) */
+  --sand-line: #D5D5D4;      /* 20% black hairline */
   --paper: #ffffff;
-  --gold: #C8A24A;           /* collegiate gold — numerals & rules */
-  --hair: #E4E0D6;           /* light divider line */
+  --hair: #D5D5D4;           /* light divider line (20% black) */
 }
 
 /* Base layout — warm white, Stanford black text */
@@ -35,8 +36,9 @@
   margin: 0 0 0.6rem;
 }
 .display-heading {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-weight: 700;
+  letter-spacing: -0.01em;
   color: var(--ink);
   line-height: 1.08;
   margin: 0;
@@ -55,10 +57,10 @@
   margin: 0.45rem 0 0;
   max-width: 80ch;
 }
-/* Full-width gold rule under the heading block */
+/* Full-width cardinal rule under the heading block */
 .gold-rule {
   height: 3px;
-  background: var(--gold);
+  background: var(--cardinal);
   border: none;
   border-radius: 2px;
   margin: 0.9rem 0 0;
@@ -74,8 +76,9 @@
 
 /* ── Stat callouts ── */
 .stat {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-weight: 700;
+  letter-spacing: -0.01em;
   color: var(--cardinal);
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -104,20 +107,20 @@
 .card-cardinal .stat,
 .card-cardinal .stat-label { color: #fff; }
 
-/* Big gold numeral (1 / 2 / 3) */
+/* Big cardinal numeral (1 / 2 / 3) */
 .step-num {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 3.2rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--cardinal);
   line-height: 1;
 }
-/* Small gold numeral (01 / 02 / 03) */
+/* Small cardinal numeral (01 / 02 / 03) */
 .step-num-sm {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.4rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--cardinal);
   line-height: 1;
 }
 
