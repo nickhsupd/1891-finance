@@ -166,7 +166,7 @@ layout: default
     <div class="reveal reveal-delay-2 card-cardinal" style="padding:1.6rem 1.5rem;display:flex;flex-direction:column;justify-content:center;">
       <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.3rem;">Phi Psi &#x2014; average per quarter</div>
       <div class="stat" style="font-size:3.4rem;color:#fff;">$16,000</div>
-      <div style="font-size:0.95rem;color:#fff;line-height:1.55;margin-top:0.8rem;">Phi Psi spends on entire quarters on what peer chapters spend on single events. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</div>
+      <div style="font-size:0.95rem;color:#fff;line-height:1.55;margin-top:0.8rem;">Phi Psi spends in an entire quarter what peer chapters spend on a single event. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</div>
     </div>
   </div>
   <div class="page-num">5</div>
@@ -279,24 +279,24 @@ layout: default
   <p class="subhead reveal reveal-delay-1">Donors will be honored alongside three milestones that define California Beta.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
-    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
-      <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">135</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
+    <div class="reveal reveal-delay-1" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
+      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">135</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">California Beta</div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Chartered Dec 18, 1891 (1881). Cal Beta and Alpha were the only &#x3A6;&#x39A;&#x3A8; chapters west of Kansas until Cal Gamma / Berkeley chartered in 1899.</div>
       </div>
       <div class="photo-frame" style="height:108px;background:#efe9da;background-image:url(/charter.jpg);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
     </div>
-    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
-      <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">50</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
+    <div class="reveal reveal-delay-2" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--hair);">
+      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">50</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">The Refounding <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; 1976&#x2013;78 ERA</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 1976: Carlos Hernandez, Mark Reinecke, and Allen Amen rebuilt the chapter from scratch, earned colony status, and initiated everyone in 1978.</div>
       </div>
       <div class="photo-frame" style="height:108px;background-image:url(/refounding.png);background-size:cover;background-position:center;"></div>
     </div>
-    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:100px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
-      <div style="text-align:center;"><div class="step-num" style="font-size:2.6rem;">25</div><div style="font-size:0.62rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
+    <div class="reveal reveal-delay-3" style="display:grid;grid-template-columns:150px 1fr 178px;gap:1.4rem;align-items:center;padding:0.5rem 0;">
+      <div style="text-align:center;"><div class="step-num" style="font-size:4rem;">25</div><div style="font-size:0.74rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);">Years</div></div>
       <div>
         <div style="font-weight:700;font-size:1.05rem;color:var(--cardinal);margin-bottom:0.2rem;">Move to 592 Mayfield <span style="font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--cardinal);">&#183; FALL 2002</span></div>
         <div style="font-size:0.8rem;color:var(--ink-soft);line-height:1.5;">Fall 2002: California Beta moved into 592 Mayfield Drive, the chapter&#x2019;s home for a quarter century and the place where every modern Cal Beta memory was made.</div>
