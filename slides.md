@@ -147,26 +147,33 @@ layout: default
   <h2 class="display-heading reveal" style="font-size:2.7rem;color:var(--cardinal);margin:0;">We Do More With Less</h2>
   <p class="subhead reveal reveal-delay-1">While peer chapters spend tens of thousands per event, we build our own setups from basic materials we buy at Home Depot.</p>
   <div class="gold-rule reveal reveal-delay-1"></div>
-  <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:1.8rem;flex:1;align-items:stretch;">
-    <div class="reveal reveal-delay-1" style="display:flex;flex-direction:column;justify-content:center;">
-      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:0.9rem;">What peers spend</div>
-      <div style="display:grid;grid-template-columns:140px 1fr;gap:1.1rem;align-items:center;padding-bottom:0.85rem;border-bottom:1px solid var(--hair);">
-        <div class="stat" style="font-size:2.3rem;">$15,000</div>
-        <div><div style="font-weight:700;font-size:1rem;">Sigma Phi Epsilon</div><div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;">A single formal to co-host with Alpha Phi.</div></div>
-      </div>
-      <div style="display:grid;grid-template-columns:140px 1fr;gap:1.1rem;align-items:center;padding:0.85rem 0;border-bottom:1px solid var(--hair);">
-        <div class="stat" style="font-size:2.3rem;">$10,000</div>
-        <div><div style="font-weight:700;font-size:1rem;">Sigma Phi Epsilon</div><div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;">A metal structure, the same semester.</div></div>
-      </div>
-      <div style="display:grid;grid-template-columns:140px 1fr;gap:1.1rem;align-items:center;padding-top:0.85rem;">
-        <div class="stat" style="font-size:2.3rem;">$20,000</div>
-        <div><div style="font-weight:700;font-size:1rem;">Sigma Nu</div><div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;">A single party event.</div></div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.3rem;">
+    <div>
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:0.8rem;">What peers spend on a single event</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;">
+        <div class="reveal reveal-delay-1" style="background:var(--sandstone);border-radius:10px;padding:1.2rem 1.3rem;">
+          <div class="stat" style="font-size:2.6rem;">$20,000</div>
+          <div style="font-weight:700;font-size:1rem;margin-top:0.5rem;">Sigma Nu</div>
+          <div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;margin-top:0.1rem;">A single party event.</div>
+        </div>
+        <div class="reveal reveal-delay-2" style="background:var(--sandstone);border-radius:10px;padding:1.2rem 1.3rem;">
+          <div class="stat" style="font-size:2.6rem;">$15,000</div>
+          <div style="font-weight:700;font-size:1rem;margin-top:0.5rem;">Sigma Phi Epsilon</div>
+          <div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;margin-top:0.1rem;">A single formal to co-host with Alpha Phi.</div>
+        </div>
+        <div class="reveal reveal-delay-3" style="background:var(--sandstone);border-radius:10px;padding:1.2rem 1.3rem;">
+          <div class="stat" style="font-size:2.6rem;">$10,000</div>
+          <div style="font-weight:700;font-size:1rem;margin-top:0.5rem;">Sigma Phi Epsilon</div>
+          <div style="font-size:0.82rem;color:var(--ink-soft);line-height:1.4;margin-top:0.1rem;">A metal structure, the same semester.</div>
+        </div>
       </div>
     </div>
-    <div class="reveal reveal-delay-2 card-cardinal" style="padding:1.6rem 1.5rem;display:flex;flex-direction:column;justify-content:center;">
-      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.3rem;">Phi Psi &#x2014; average per quarter</div>
-      <div class="stat" style="font-size:3.4rem;color:#fff;">$16,000</div>
-      <div style="font-size:0.95rem;color:#fff;line-height:1.55;margin-top:0.8rem;">Phi Psi spends in an entire quarter what peer chapters spend on a single event. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</div>
+    <div class="reveal reveal-delay-3" style="background:var(--cardinal);border-radius:10px;padding:1.4rem 1.7rem;display:grid;grid-template-columns:auto 1fr;gap:1.8rem;align-items:center;color:#fff;">
+      <div>
+        <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.8);margin-bottom:0.15rem;">Phi Psi &#x2014; average per quarter</div>
+        <div class="stat" style="font-size:3.4rem;color:#fff;">$16,000</div>
+      </div>
+      <div style="font-size:1.02rem;color:#fff;line-height:1.55;border-left:1px solid rgba(255,255,255,0.3);padding-left:1.8rem;">Phi Psi spends in an entire quarter what peer chapters spend on a single event. It&#x2019;s a point of pride, but as costs rise it&#x2019;s not a sustainable foundation.</div>
     </div>
   </div>
   <div class="page-num">5</div>
