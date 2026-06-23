@@ -35,9 +35,15 @@ See `style.css` (CSS variables in `:root`). Per identity.stanford.edu:
 
 ## Copy rule (IMPORTANT)
 
-Keep the deck's wording **verbatim** from the source. Do not paraphrase, tighten, or
-reword slide copy unless the user explicitly authorizes it for a specific slide.
-Layout/design changes are fine; copy changes need sign-off.
+Keep the deck's wording **verbatim** from the source draft — including capitalization and
+punctuation (e.g. write "Student-run Business", and "$2,000,000" not "$2.0M"). Redesign
+layout/format/visuals freely, but do **not** paraphrase, tighten, or reword slide copy
+unless the user explicitly authorizes it for a specific slide.
+
+Treat **layout and wording as separate permissions**: if a layout would read better with
+shorter text, change the layout to fit the words — or ask first. (Learned the hard way:
+reworded copy on several slides had to be reverted; only explicitly-approved slides may
+have their text changed.)
 
 ## Password gate
 
