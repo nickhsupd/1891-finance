@@ -250,15 +250,15 @@ layout: default
   <div style="display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:0;flex:1;align-items:center;">
     <div style="padding-right:2rem;">
       <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Committed</div>
-      <div class="stat" style="font-size:3.6rem;line-height:1.05;">$120K</div>
-      <div style="font-size:0.82rem;color:var(--ink-soft);margin-bottom:0.8rem;">of $250,000 goal &#183; 48% funded</div>
+      <div class="stat" style="font-size:3.6rem;line-height:1.05;">$145K</div>
+      <div style="font-size:0.82rem;color:var(--ink-soft);margin-bottom:0.8rem;">of $250,000 goal &#183; 58% funded</div>
       <div style="height:12px;border-radius:6px;background:var(--sandstone);border:1px solid var(--sand-line);overflow:hidden;max-width:340px;">
-        <div style="height:100%;width:48%;background:var(--cardinal);"></div>
+        <div style="height:100%;width:58%;background:var(--cardinal);"></div>
       </div>
     </div>
     <div style="padding:0 1.6rem;border-left:1px solid var(--hair);">
       <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--ink-soft);">Remaining</div>
-      <div class="stat" style="font-size:2.9rem;line-height:1.05;">$130K</div>
+      <div class="stat" style="font-size:2.9rem;line-height:1.05;">$105K</div>
       <div style="font-size:0.82rem;color:var(--ink-soft);">to reach the goal</div>
     </div>
     <div style="padding:0 0 0 1.6rem;border-left:1px solid var(--hair);">
@@ -321,7 +321,7 @@ layout: default
     <h2 style="font-family:'Source Sans 3',sans-serif;font-size:3.2rem;font-weight:700;line-height:1.02;margin:0;color:#fff;">August 31, 2026</h2>
     <div style="width:70px;height:3px;background:#fff;border-radius:2px;margin:1.1rem 0;"></div>
     <p style="font-size:1rem;color:#f3e7d8;line-height:1.55;margin:0;max-width:42ch;">Pledges committed by August 31st to activate the SMC vehicle for the 2026&#x2013;27 year.</p>
-    <div style="font-family:'Source Sans 3',sans-serif;font-size:1.5rem;font-weight:700;color:#fff;margin-top:1.4rem;">$130,000 remaining to reach the goal</div>
+    <div style="font-family:'Source Sans 3',sans-serif;font-size:1.5rem;font-weight:700;color:#fff;margin-top:1.4rem;">$105,000 remaining to reach the goal</div>
   </div>
   <div style="flex:1;position:relative;background-image:url(/house.jpg);background-size:cover;background-position:center 22%;">
     <div style="position:absolute;right:1rem;bottom:0.8rem;font-size:0.78rem;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.6);">Phi Psi &#43; Andrew Luck</div>
